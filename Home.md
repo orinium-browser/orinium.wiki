@@ -1,8 +1,5 @@
 Welcome to the orinium wiki!
 
-了解です。
-以下は **シンプルで読みやすいGitHub Wikiのトップページ** 向けMarkdownです👇
-
 # 🦀 Orinium Browser
 Rust製のブラウザエンジンです。
 
